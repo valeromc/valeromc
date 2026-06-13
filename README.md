@@ -1,4 +1,10 @@
 <div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=valeromc.valeromc&right_color=darkgray"  />
+</div>
+
+###
+
+<div align="center">
   <a href="https://discord.com/users/808100055952654337" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  />
   </a>
@@ -18,7 +24,7 @@
 
 ###
 
-<h3 align="center">Hi, I'm Valero. I create graphic designs for friends, clients, and my own projects. <br>If you need graphic designs for your project, feel free to send me a direct message on</h3>
+<h3 align="center">Hi, I'm valero. I create graphic designs for friends, clients, and my own projects. <br>If you need graphic designs for your project, feel free to send me a direct message on</h3>
 
 ###
 
