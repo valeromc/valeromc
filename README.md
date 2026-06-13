@@ -12,6 +12,40 @@
 
 ###
 
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=onedark"  />
+</div>
+
+###
+
+<h3 align="center">Hi, I'm Valero. I create graphic designs for friends, clients, and my own projects. <br>If you need graphic designs for your project, feel free to send me a direct message on</h3>
+
+###
+
+<div align="center">
+  <img height="200" src="https://raw.githubusercontent.com/valeromc/VA.org/refs/heads/main/Images/GitHub%20Profile/ProfileGraphic01.png"  />
+</div>
+
+###
+
+<div align="center">
+  <img height="200" src="https://raw.githubusercontent.com/valeromc/VA.org/refs/heads/main/Images/GitHub%20Profile/ProfileGraphic02.png"  />
+</div>
+
+###
+
+<div align="center">
+  <img height="200" src="https://raw.githubusercontent.com/valeromc/VA.org/refs/heads/main/Images/GitHub%20Profile/ProfileGraphic03.png"  />
+</div>
+
+###
+
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=onedark"  />
+</div>
+
+###
+
 <div align="center">
   <img src="https://img.shields.io/badge/Adobe After Effects-9999FF?logo=adobeaftereffects&logoColor=black&style=for-the-badge" height="40" alt="aftereffects logo"  />
   <img width="12" />
